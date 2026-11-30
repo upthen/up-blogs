@@ -12,7 +12,7 @@ tags: [曾国藩, 日课, 修身]
 
 ## 日课十三条
 
-<div text-center border-1px border-solid border-aux1 rounded p-5>
+<div border-1px border-solid border-aux1 rounded p-5 leading-loose>
 一、主敬——整齐严肃，无时不惧。无事时心在腔子里，应事时专一不杂。<br/>
 二、静坐——每日不拘何时，静坐一会，体验静极生阳来复之仁心。正位凝命，如鼎之镇。<br/>
 三、早起——黎明即起，醒后勿沾恋。<br/>
